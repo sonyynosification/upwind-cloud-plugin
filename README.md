@@ -53,3 +53,7 @@ To add the skill to one of these, copy `skills/upwind` into the agent's skills f
 
 The JSON manifests are generated. Edit `scripts/build.mjs`, run `node scripts/build.mjs`, and raise
 `version` there with every release.
+
+## License
+
+[MIT](LICENSE)

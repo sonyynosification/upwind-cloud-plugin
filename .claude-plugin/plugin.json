@@ -1,6 +1,6 @@
 {
   "name": "upwind-cloud",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics.",
   "author": {
     "name": "Upwind Cloud",
@@ -8,6 +8,7 @@
   },
   "homepage": "https://console.upwind.cloud",
   "repository": "https://github.com/sonyynosification/upwind-cloud-plugin",
+  "license": "MIT",
   "keywords": [
     "upwind",
     "cloud",

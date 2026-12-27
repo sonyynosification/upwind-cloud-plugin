@@ -4,7 +4,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const name = "upwind-cloud";
 const displayName = "Upwind Cloud";
-const version = "0.1.0";
+const version = "0.1.1";
 const description =
   "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics.";
 const author = { name: displayName, url: "https://console.upwind.cloud" };
@@ -16,7 +16,7 @@ const server = "upwind";
 const url = "https://processor.upwind.cloud/mcp";
 const auth = "https://authorization.upwind.cloud/oauth2";
 
-const base = { name, version, description, author, homepage, repository, keywords };
+const base = { name, version, description, author, homepage, repository, license: "MIT", keywords };
 const marketplace = {
   name,
   owner: { name: displayName },
