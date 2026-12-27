@@ -1,0 +1,14 @@
+{
+  "name": "upwind-cloud",
+  "owner": {
+    "name": "Upwind Cloud"
+  },
+  "plugins": [
+    {
+      "name": "upwind-cloud",
+      "source": "./",
+      "description": "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics."
+    }
+  ],
+  "description": "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics."
+}

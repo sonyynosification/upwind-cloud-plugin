@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "upwind": {
+      "type": "http",
+      "url": "https://processor.upwind.cloud/mcp"
+    }
+  }
+}

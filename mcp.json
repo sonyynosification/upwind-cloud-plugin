@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "upwind": {
+      "type": "streamable-http",
+      "url": "https://processor.upwind.cloud/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://authorization.upwind.cloud/oauth2/authorize",
+            "tokenUrl": "https://authorization.upwind.cloud/oauth2/token",
+            "registrationUrl": "https://authorization.upwind.cloud/oauth2/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

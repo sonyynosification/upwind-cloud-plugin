@@ -1,0 +1,19 @@
+{
+  "name": "upwind-cloud",
+  "version": "0.1.0",
+  "description": "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics.",
+  "author": {
+    "name": "Upwind Cloud",
+    "url": "https://console.upwind.cloud"
+  },
+  "homepage": "https://console.upwind.cloud",
+  "repository": "https://github.com/sonyynosification/upwind-cloud-plugin",
+  "keywords": [
+    "upwind",
+    "cloud",
+    "hosting",
+    "deploy",
+    "logs",
+    "mcp"
+  ]
+}
