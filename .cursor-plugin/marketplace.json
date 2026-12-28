@@ -7,7 +7,7 @@
     {
       "name": "upwind-cloud",
       "source": "./",
-      "description": "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics."
+      "description": "Work with your Upwind Cloud projects: set up, deploy, start and stop services, explain failed deploys, and read logs, health and metrics."
     }
   ]
 }

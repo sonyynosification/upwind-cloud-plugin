@@ -4,9 +4,9 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const name = "upwind-cloud";
 const displayName = "Upwind Cloud";
-const version = "0.1.1";
+const version = "0.2.0";
 const description =
-  "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics.";
+  "Work with your Upwind Cloud projects: set up, deploy, start and stop services, explain failed deploys, and read logs, health and metrics.";
 const author = { name: displayName, url: "https://console.upwind.cloud" };
 const homepage = "https://console.upwind.cloud";
 const repository = "https://github.com/sonyynosification/upwind-cloud-plugin";

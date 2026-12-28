@@ -1,10 +1,10 @@
 # Upwind Cloud plugin
 
 Connects coding agents to [Upwind Cloud](https://console.upwind.cloud): the Upwind MCP server, plus a
-skill that teaches the agent how to set up and troubleshoot services.
+skill that teaches the agent how to set up, deploy and troubleshoot services.
 
-You sign in with your Upwind account in the browser. There is no API key. The agent can save changes
-but never deploys: you do that from the console.
+You sign in with your Upwind account in the browser. There is no API key. You choose there
+whether the agent may change services, and whether it may deploy, start and stop them.
 
 ## Install
 

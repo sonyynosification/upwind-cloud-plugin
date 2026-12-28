@@ -1,7 +1,7 @@
 {
   "name": "upwind-cloud",
-  "version": "0.1.1",
-  "description": "Work with your Upwind Cloud projects: set up services, explain failed deploys, and read logs, health and metrics.",
+  "version": "0.2.0",
+  "description": "Work with your Upwind Cloud projects: set up, deploy, start and stop services, explain failed deploys, and read logs, health and metrics.",
   "author": {
     "name": "Upwind Cloud",
     "url": "https://console.upwind.cloud"
